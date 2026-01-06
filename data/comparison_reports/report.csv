@@ -1,0 +1,69 @@
+Prompt,Model,Response,Timestamp
+llm models ,ChatGPT,"Error: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************J9kA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}",2026-01-06 09:51:53
+llm models ,Gemini,"LLM stands for **Large Language Model**.
+
+They are a type of artificial intelligence (AI) model, specifically a deep learning model, designed to understand, generate, and manipulate human language.
+
+Here's a breakdown of what that means:
+
+1.  **""Large""**: This refers to two main things:
+    *   **Number of Parameters**: LLMs have billions, even trillions, of parameters. These are the values the model learns during training, allowing it to make predictions. More parameters generally mean a more complex and capable model.
+    *   **Training Data**: They are trained on truly massive datasets of text and code from the internet (books, articles, websites, code repositories, etc.). This vast exposure to human language helps them learn grammar, facts, reasoning patterns, and even stylistic nuances.
+
+2.  **""Language""**: Their primary domain is human language. They are designed to process and produce text.
+
+3.  **""Model""**: This refers to the computational structure, typically a neural network, specifically using a ""Transformer"" architecture. The Transformer architecture is particularly good at handling long-range dependencies in text, which is crucial for understanding context over many sentences or paragraphs.
+
+**How They Work (Simplified):**
+
+At their core, an LLM's primary function is to **predict the next word (or token)** in a sequence. When you give it a prompt, it analyzes the input, draws upon the patterns and knowledge it learned during training, and then generates the most probable next word. It repeats this process word by word to build out a coherent and contextually relevant response.
+
+**Key Characteristics & Capabilities:**
+
+*   **Generative:** They can create new, original content (stories, articles, emails, code, etc.).
+*   **Contextual Understanding:** They can understand the meaning and context of your input, even when it's complex or ambiguous.
+*   **Multipurpose:** A single LLM can often perform a wide range of tasks without specific fine-tuning for each, such as:
+    *   **Answering questions**
+    *   **Summarizing texts**
+    *   **Translating languages**
+    *   **Writing different kinds of creative content**
+    *   **Debugging or generating code**
+    *   **Brainstorming ideas**
+    *   **Chatting conversationally**
+*   **Emergent Abilities:** As models get larger and are trained on more data, they sometimes develop unexpected ""emergent abilities"" that weren't explicitly programmed, like basic reasoning or mathematical capabilities.
+
+**Prominent Examples of LLMs:**
+
+*   **OpenAI's GPT series** (e.g., GPT-3, GPT-3.5, GPT-4, which powers ChatGPT)
+*   **Google's PaLM (now Gemini)**
+*   **Meta's Llama series**
+*   **Anthropic's Claude**
+*   **Mistral AI models**
+
+**Limitations and Challenges:**
+
+*   **Hallucinations:** They can generate factually incorrect information with high confidence.
+*   **Bias:** They can perpetuate and amplify biases present in their training data.
+*   **Lack of True Understanding:** They don't ""understand"" in the human sense; they are pattern-matching machines. They lack common sense or real-world experience.
+*   **Ethical Concerns:** Misinformation, misuse for malicious purposes, job displacement, and copyright issues.
+*   **Computational Cost:** Training and running these models require immense computational power.
+*   **Up-to-dateness:** Their knowledge is often capped at the date of their last training data update.
+
+Despite their limitations, LLMs represent a significant leap in AI capabilities and are rapidly being integrated into various applications and industries.",2026-01-06 09:51:53
+llm models ,LLaMA,"LLM (Large Language Model) models are a type of artificial intelligence (AI) designed to process and generate human-like language. Here's a comprehensive overview of LLM models:
+
+**What are LLM models?**
+
+LLM models are a type of neural network that uses deep learning techniques to analyze and understand human language. They are trained on vast amounts of text data, allowing them to learn patterns, relationships, and context within language.
+
+**Key characteristics of LLM models:**
+
+1. **Large-scale training data**: LLM models are typically trained on massive datasets, often in the tens of billions of parameters.
+2. **Self-supervised learning**: LLM models learn from unlabeled data, where the model is trained to predict the next word or token in a sequence.
+3. **Contextual understanding**: LLM models can understand the context and relationships between words, allowing them to generate coherent and relevant text.
+4. **Generative capabilities**: LLM models can generate text, summarize content, and even create new text based on a given prompt or topic.
+
+**Types of LLM models:**
+
+1. **Transformer-based models**: These models, such as BERT (Bidirectional Encoder Representations from Transformers) and RoBERTa, use a self-attention mechanism to analyze the input text.
+2. **Recurrent Neural Network (RNN) models**: These models, such as LSTMs (Long Short-Term Memory) and GRUs (Gated Recurrent Units",2026-01-06 09:51:53
